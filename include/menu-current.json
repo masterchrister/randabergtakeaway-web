@@ -16,16 +16,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 240,
-        "dine_in": 269
+        "takeaway": 260,
+        "dine_in": 289
       },
       "category": "Kokkens Spesial",
-      "ingredients": ["oksekjøtt", "kylling", "svinekjøtt", "kongereker", "grønnsaker", "soya"],
-      "tags": ["spesial", "kombinasjon", "wok"],
-      "allergens": ["soy", "crustaceans"],
+      "ingredients": [
+        "oksekjøtt",
+        "kylling",
+        "svinekjøtt",
+        "kongereker",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "spesial",
+        "kombinasjon",
+        "wok"
+      ],
+      "allergens": [
+        "crustaceans",
+        "gluten"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og skalldyr.",
-        "en": "Contains soy and crustaceans."
+        "no": "Inneholder skalldyr og gluten.",
+        "en": "Contains crustaceans and gluten."
       },
       "dietary": [],
       "available": true,
@@ -44,18 +58,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 220
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kokkens Spesial",
-      "ingredients": ["grønnsaker", "soya"],
-      "tags": ["vegetar", "wok", "grønnsaker"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "vegetar",
+        "wok",
+        "grønnsaker"
+      ],
+      "allergens": [
+        "soy"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya. Valg av saus kan påvirke allergener.",
         "en": "Contains soy. Choice of sauce may affect allergens."
       },
-      "dietary": ["vegetarian"],
+      "dietary": [
+        "vegetarian"
+      ],
       "available": true,
       "spice_level": 1,
       "customization_options": [
@@ -67,8 +92,21 @@
             "en": "Choose Sauce"
           },
           "options": [
-            { "name": { "no": "Karrisaus", "en": "Curry sauce" }, "price_modifier": 0, "default": true },
-            { "name": { "no": "Chilisaus (sterk)", "en": "Chili sauce (spicy)" }, "price_modifier": 0 }
+            {
+              "name": {
+                "no": "Karrisaus",
+                "en": "Curry sauce"
+              },
+              "price_modifier": 0,
+              "default": true
+            },
+            {
+              "name": {
+                "no": "Chilisaus (sterk)",
+                "en": "Chili sauce (spicy)"
+              },
+              "price_modifier": 0
+            }
           ]
         }
       ]
@@ -86,13 +124,24 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 220
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kokkens Spesial",
-      "ingredients": ["kyllingvinger", "hvetemel", "egg"],
-      "tags": ["kylling", "fritert", "vinger"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "kyllingvinger",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "kylling",
+        "fritert",
+        "vinger"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten. Valg av saus kan påvirke allergener.",
         "en": "Contains egg and gluten. Choice of sauce may affect allergens."
@@ -109,8 +158,24 @@
             "en": "Choose Sauce"
           },
           "options": [
-            { "name": { "no": "Karrisaus", "en": "Curry sauce" }, "price_modifier": 0, "default": true, "allergens": ["coconut-milk"] },
-            { "name": { "no": "Søt-sur saus", "en": "Sweet and sour sauce" }, "price_modifier": 0 }
+            {
+              "name": {
+                "no": "Karrisaus",
+                "en": "Curry sauce"
+              },
+              "price_modifier": 0,
+              "default": true,
+              "allergens": [
+                "coconut-milk"
+              ]
+            },
+            {
+              "name": {
+                "no": "Søt-sur saus",
+                "en": "Sweet and sour sauce"
+              },
+              "price_modifier": 0
+            }
           ]
         }
       ]
@@ -128,18 +193,35 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kokkens Spesial",
-      "ingredients": ["grønnsaker", "cashewnøtter", "soya"],
-      "tags": ["vegansk", "vegetar", "wok", "grønnsaker", "cashewnøtter"],
-      "allergens": ["soy", "cashews"],
+      "ingredients": [
+        "grønnsaker",
+        "cashewnøtter",
+        "soya"
+      ],
+      "tags": [
+        "vegansk",
+        "vegetar",
+        "wok",
+        "grønnsaker",
+        "cashewnøtter"
+      ],
+      "allergens": [
+        "cashews",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og cashewnøtter.",
-        "en": "Contains soy and cashews."
+        "no": "Inneholder cashewnøtter, gluten og soya.",
+        "en": "Contains cashews, gluten and soy."
       },
-      "dietary": ["vegan", "vegetarian"],
+      "dietary": [
+        "vegan",
+        "vegetarian"
+      ],
       "available": true,
       "spice_level": 0
     },
@@ -157,8 +239,8 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 490,
-        "dine_in": 550
+        "takeaway": 530,
+        "dine_in": 580
       },
       "category": "Middag for flere personer",
       "included_dishes": [
@@ -181,8 +263,18 @@
           }
         }
       ],
-      "tags": ["deal", "meny", "2 personer", "middag"],
-      "allergens": ["soy", "egg", "peanuts", "gluten"],
+      "tags": [
+        "deal",
+        "meny",
+        "2 personer",
+        "middag"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "peanuts",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg, peanøtter og gluten.",
         "en": "Contains soy, egg, peanuts and gluten."
@@ -204,8 +296,8 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 670,
-        "dine_in": 730
+        "takeaway": 720,
+        "dine_in": 780
       },
       "category": "Middag for flere personer",
       "included_dishes": [
@@ -228,8 +320,18 @@
           }
         }
       ],
-      "tags": ["deal", "meny", "3 personer", "middag"],
-      "allergens": ["soy", "egg", "gluten", "crustaceans"],
+      "tags": [
+        "deal",
+        "meny",
+        "3 personer",
+        "middag"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg, gluten og skalldyr.",
         "en": "Contains soy, egg, gluten and crustaceans."
@@ -251,8 +353,8 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 1050,
-        "dine_in": 1200
+        "takeaway": 1150,
+        "dine_in": 1320
       },
       "category": "Middag for flere personer",
       "included_dishes": [
@@ -287,8 +389,18 @@
           }
         }
       ],
-      "tags": ["deal", "meny", "4 personer", "middag"],
-      "allergens": ["soy", "egg", "gluten", "crustaceans"],
+      "tags": [
+        "deal",
+        "meny",
+        "4 personer",
+        "middag"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg, gluten og skalldyr.",
         "en": "Contains soy, egg, gluten and crustaceans."
@@ -316,8 +428,14 @@
       },
       "category": "Forretter",
       "ingredients": [],
-      "tags": ["forrett", "klassiker"],
-      "allergens": ["egg", "gluten"],
+      "tags": [
+        "forrett",
+        "klassiker"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten.",
         "en": "Contains egg and gluten."
@@ -339,13 +457,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 92,
-        "dine_in": 110
+        "takeaway": 105,
+        "dine_in": 120
       },
       "category": "Forretter",
-      "ingredients": ["kylling", "peanøtter", "egg", "hvetemel"],
-      "tags": ["forrett", "satay", "kylling"],
-      "allergens": ["egg", "peanuts", "gluten"],
+      "ingredients": [
+        "kylling",
+        "peanøtter",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "forrett",
+        "satay",
+        "kylling"
+      ],
+      "allergens": [
+        "egg",
+        "peanuts",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg, peanøtter og gluten.",
         "en": "Contains egg, peanuts and gluten."
@@ -367,13 +498,25 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 92,
-        "dine_in": 110
+        "takeaway": 105,
+        "dine_in": 120
       },
       "category": "Forretter",
-      "ingredients": ["kongereker", "grønnsaker", "hvetemel", "egg"],
-      "tags": ["forrett", "sjømat"],
-      "allergens": ["egg", "gluten", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "grønnsaker",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "forrett",
+        "sjømat"
+      ],
+      "allergens": [
+        "egg",
+        "gluten",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg, gluten og skalldyr.",
         "en": "Contains egg, gluten and crustaceans."
@@ -395,13 +538,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 110,
-        "dine_in": 120
+        "takeaway": 120,
+        "dine_in": 130
       },
       "category": "Forretter",
-      "ingredients": ["kongereker", "peanøtter", "egg", "hvetemel"],
-      "tags": ["forrett", "satay", "sjømat"],
-      "allergens": ["egg", "peanuts", "gluten", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "peanøtter",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "forrett",
+        "satay",
+        "sjømat"
+      ],
+      "allergens": [
+        "egg",
+        "peanuts",
+        "gluten",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg, peanøtter, gluten og skalldyr.",
         "en": "Contains egg, peanuts, gluten and crustaceans."
@@ -423,13 +580,22 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 105,
+        "takeaway": 110,
         "dine_in": 120
       },
       "category": "Forretter",
-      "ingredients": ["mais", "kylling", "egg"],
-      "tags": ["forrett", "suppe"],
-      "allergens": ["egg"],
+      "ingredients": [
+        "mais",
+        "kylling",
+        "egg"
+      ],
+      "tags": [
+        "forrett",
+        "suppe"
+      ],
+      "allergens": [
+        "egg"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg.",
         "en": "Contains egg."
@@ -442,7 +608,7 @@
       "id": "dish-006",
       "dish_number": "6",
       "name": {
-        "no": "Pekingsuppe med kongereke og kylling",
+        "no": "Pekingsuppe med kongereker og kylling",
         "en": "Peking soup"
       },
       "description": {
@@ -451,13 +617,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 105,
+        "takeaway": 110,
         "dine_in": 120
       },
       "category": "Forretter",
-      "ingredients": ["sopp", "bambusskudd", "egg", "reker"],
-      "tags": ["forrett", "suppe", "sterk"],
-      "allergens": ["soy", "egg", "crustaceans"],
+      "ingredients": [
+        "sopp",
+        "bambusskudd",
+        "egg",
+        "reker"
+      ],
+      "tags": [
+        "forrett",
+        "suppe",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og skalldyr.",
         "en": "Contains soy, egg and crustaceans."
@@ -470,8 +649,8 @@
       "id": "dish-606",
       "dish_number": "606",
       "name": {
-        "no": "Tom Yum suppe med kongereker og kylling",
-        "en": "Tom Yum soup with king prawns"
+        "no": "Tom Yum suppe med nudler, kongereker og kylling",
+        "en": "Tom Yum soup with noodles, king prawns and chicken"
       },
       "description": {
         "no": "En sterk og syrlig thailandsk suppe med kongereker.",
@@ -479,13 +658,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 120,
-        "dine_in": 140
+        "takeaway": 169,
+        "dine_in": 179
       },
       "category": "Forretter",
-      "ingredients": ["kongereker", "kokosmelk", "chili", "sitronskall"],
-      "tags": ["forrett", "suppe", "sterk", "thailandsk"],
-      "allergens": ["coconut-milk", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "kokosmelk",
+        "chili",
+        "sitronskall"
+      ],
+      "tags": [
+        "forrett",
+        "suppe",
+        "sterk",
+        "thailandsk"
+      ],
+      "allergens": [
+        "coconut-milk",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder kokosmelk og skalldyr.",
         "en": "Contains coconut milk and crustaceans."
@@ -507,13 +699,24 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 99,
-        "dine_in": 110
+        "takeaway": 110,
+        "dine_in": 120
       },
       "category": "Forretter",
-      "ingredients": ["kyllingvinger", "salat", "hvetemel", "egg"],
-      "tags": ["forrett", "kylling"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "kyllingvinger",
+        "salat",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "forrett",
+        "kylling"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten.",
         "en": "Contains egg and gluten."
@@ -535,13 +738,24 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 115,
-        "dine_in": 140
+        "takeaway": 125,
+        "dine_in": 150
       },
       "category": "Forretter",
-      "ingredients": ["svineribbe", "salat", "hvetemel", "egg"],
-      "tags": ["forrett", "svin"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "svineribbe",
+        "salat",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "forrett",
+        "svin"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten.",
         "en": "Contains egg and gluten."
@@ -564,13 +778,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 225,
+        "dine_in": 240
       },
       "category": "Nudler",
-      "ingredients": ["nudler", "kylling", "egg", "peanøtter", "grønnsaker"],
-      "tags": ["nudler", "kylling", "thai", "sterk"],
-      "allergens": ["egg", "peanuts"],
+      "ingredients": [
+        "nudler",
+        "kylling",
+        "egg",
+        "peanøtter",
+        "grønnsaker"
+      ],
+      "tags": [
+        "nudler",
+        "kylling",
+        "thai",
+        "sterk"
+      ],
+      "allergens": [
+        "egg",
+        "peanuts"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og peanøtter.",
         "en": "Contains egg and peanuts."
@@ -592,16 +820,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 225,
+        "dine_in": 240
       },
       "category": "Nudler",
-      "ingredients": ["nudler", "kylling", "soya", "egg", "grønnsaker"],
-      "tags": ["nudler", "kylling", "kinesisk"],
-      "allergens": ["soy", "egg"],
+      "ingredients": [
+        "nudler",
+        "kylling",
+        "soya",
+        "egg",
+        "grønnsaker"
+      ],
+      "tags": [
+        "nudler",
+        "kylling",
+        "kinesisk"
+      ],
+      "allergens": [
+        "egg",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og egg.",
-        "en": "Contains soy and egg."
+        "no": "Inneholder egg, gluten og soya.",
+        "en": "Contains egg, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -620,16 +862,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 225,
+        "dine_in": 240
       },
       "category": "Nudler",
-      "ingredients": ["nudler", "oksekjøtt", "soya", "egg", "grønnsaker"],
-      "tags": ["nudler", "okse", "kinesisk"],
-      "allergens": ["soy", "egg"],
+      "ingredients": [
+        "nudler",
+        "oksekjøtt",
+        "soya",
+        "egg",
+        "grønnsaker"
+      ],
+      "tags": [
+        "nudler",
+        "okse",
+        "kinesisk"
+      ],
+      "allergens": [
+        "egg",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og egg.",
-        "en": "Contains soy and egg."
+        "no": "Inneholder egg, gluten og soya.",
+        "en": "Contains egg, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -648,13 +904,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 225,
+        "dine_in": 240
       },
       "category": "Nudler",
-      "ingredients": ["nudler", "oksekjøtt", "egg", "peanøtter", "grønnsaker"],
-      "tags": ["nudler", "okse", "thai", "sterk"],
-      "allergens": ["egg", "peanuts"],
+      "ingredients": [
+        "nudler",
+        "oksekjøtt",
+        "egg",
+        "peanøtter",
+        "grønnsaker"
+      ],
+      "tags": [
+        "nudler",
+        "okse",
+        "thai",
+        "sterk"
+      ],
+      "allergens": [
+        "egg",
+        "peanuts"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og peanøtter.",
         "en": "Contains egg and peanuts."
@@ -676,13 +946,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 235,
-        "dine_in": 260
+        "takeaway": 250,
+        "dine_in": 270
       },
       "category": "Nudler",
-      "ingredients": ["nudler", "kongereker", "egg", "peanøtter", "grønnsaker"],
-      "tags": ["nudler", "kongereker", "sjømat", "thai", "sterk"],
-      "allergens": ["egg", "peanuts", "crustaceans"],
+      "ingredients": [
+        "nudler",
+        "kongereker",
+        "egg",
+        "peanøtter",
+        "grønnsaker"
+      ],
+      "tags": [
+        "nudler",
+        "kongereker",
+        "sjømat",
+        "thai",
+        "sterk"
+      ],
+      "allergens": [
+        "egg",
+        "peanuts",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg, peanøtter og skalldyr.",
         "en": "Contains egg, peanuts and crustaceans."
@@ -704,16 +990,33 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 235,
-        "dine_in": 260
+        "takeaway": 250,
+        "dine_in": 270
       },
       "category": "Nudler",
-      "ingredients": ["nudler", "oksekjøtt", "svinekjøtt", "kylling", "kongereker", "soya", "egg"],
-      "tags": ["nudler", "kombinasjon", "spesial"],
-      "allergens": ["soy", "egg", "crustaceans"],
+      "ingredients": [
+        "nudler",
+        "oksekjøtt",
+        "svinekjøtt",
+        "kylling",
+        "kongereker",
+        "soya",
+        "egg"
+      ],
+      "tags": [
+        "nudler",
+        "kombinasjon",
+        "spesial"
+      ],
+      "allergens": [
+        "crustaceans",
+        "egg",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya, egg og skalldyr.",
-        "en": "Contains soy, egg and crustaceans."
+        "no": "Inneholder skalldyr, egg, gluten og soya.",
+        "en": "Contains crustaceans, egg, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -732,18 +1035,32 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 195,
-        "dine_in": 220
+        "takeaway": 210,
+        "dine_in": 240
       },
       "category": "Nudler",
-      "ingredients": ["nudler", "grønnsaker", "soya", "egg"],
-      "tags": ["nudler", "vegetar"],
-      "allergens": ["soy", "egg"],
+      "ingredients": [
+        "nudler",
+        "grønnsaker",
+        "soya",
+        "egg"
+      ],
+      "tags": [
+        "nudler",
+        "vegetar"
+      ],
+      "allergens": [
+        "egg",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og egg.",
-        "en": "Contains soy and egg."
+        "no": "Inneholder egg, gluten og soya.",
+        "en": "Contains egg, gluten and soy."
       },
-      "dietary": ["vegetarian"],
+      "dietary": [
+        "vegetarian"
+      ],
       "available": true,
       "spice_level": 0
     },
@@ -760,13 +1077,24 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 225,
+        "dine_in": 240
       },
       "category": "Nudler",
-      "ingredients": ["risnudler", "egg", "karri", "grønnsaker"],
-      "tags": ["nudler", "singapore", "sterk"],
-      "allergens": ["egg"],
+      "ingredients": [
+        "risnudler",
+        "egg",
+        "karri",
+        "grønnsaker"
+      ],
+      "tags": [
+        "nudler",
+        "singapore",
+        "sterk"
+      ],
+      "allergens": [
+        "egg"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg.",
         "en": "Contains egg."
@@ -784,12 +1112,18 @@
           },
           "options": [
             {
-              "name": { "no": "Kylling", "en": "Chicken" },
+              "name": {
+                "no": "Kylling",
+                "en": "Chicken"
+              },
               "price_modifier": 0,
               "default": true
             },
             {
-              "name": { "no": "Oksekjøtt", "en": "Beef" },
+              "name": {
+                "no": "Oksekjøtt",
+                "en": "Beef"
+              },
               "price_modifier": 0
             }
           ]
@@ -809,13 +1143,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 225,
+        "dine_in": 240
       },
       "category": "Nudler",
-      "ingredients": ["nudler", "svinekjøtt", "egg", "peanøtter", "grønnsaker"],
-      "tags": ["nudler", "svin", "thai", "sterk"],
-      "allergens": ["egg", "peanuts"],
+      "ingredients": [
+        "nudler",
+        "svinekjøtt",
+        "egg",
+        "peanøtter",
+        "grønnsaker"
+      ],
+      "tags": [
+        "nudler",
+        "svin",
+        "thai",
+        "sterk"
+      ],
+      "allergens": [
+        "egg",
+        "peanuts"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og peanøtter.",
         "en": "Contains egg and peanuts."
@@ -838,16 +1186,31 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 230,
-        "dine_in": 250
+        "takeaway": 240,
+        "dine_in": 260
       },
       "category": "Ris",
-      "ingredients": ["ris", "kongereker", "egg", "soya", "grønnsaker"],
-      "tags": ["ris", "sjømat", "kongereker"],
-      "allergens": ["soy", "egg", "crustaceans"],
+      "ingredients": [
+        "ris",
+        "kongereker",
+        "egg",
+        "soya",
+        "grønnsaker"
+      ],
+      "tags": [
+        "ris",
+        "sjømat",
+        "kongereker"
+      ],
+      "allergens": [
+        "crustaceans",
+        "egg",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya, egg og skalldyr.",
-        "en": "Contains soy, egg and crustaceans."
+        "no": "Inneholder skalldyr, egg, gluten og soya.",
+        "en": "Contains crustaceans, egg, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -866,16 +1229,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 195,
-        "dine_in": 220
+        "takeaway": 210,
+        "dine_in": 230
       },
       "category": "Ris",
-      "ingredients": ["ris", "bacon", "oksekjøtt", "egg", "soya"],
-      "tags": ["ris", "bacon", "okse"],
-      "allergens": ["soy", "egg"],
+      "ingredients": [
+        "ris",
+        "bacon",
+        "oksekjøtt",
+        "egg",
+        "soya"
+      ],
+      "tags": [
+        "ris",
+        "bacon",
+        "okse"
+      ],
+      "allergens": [
+        "egg",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og egg.",
-        "en": "Contains soy and egg."
+        "no": "Inneholder egg, gluten og soya.",
+        "en": "Contains egg, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -894,13 +1271,25 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 175,
-        "dine_in": 195
+        "takeaway": 185,
+        "dine_in": 210
       },
       "category": "Ris",
-      "ingredients": ["ris", "kylling", "reker", "egg"],
-      "tags": ["ris", "kylling", "reker"],
-      "allergens": ["egg", "crustaceans"],
+      "ingredients": [
+        "ris",
+        "kylling",
+        "reker",
+        "egg"
+      ],
+      "tags": [
+        "ris",
+        "kylling",
+        "reker"
+      ],
+      "allergens": [
+        "egg",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og skalldyr.",
         "en": "Contains egg and crustaceans."
@@ -922,13 +1311,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 175,
-        "dine_in": 195
+        "takeaway": 185,
+        "dine_in": 210
       },
       "category": "Ris",
-      "ingredients": ["ris", "kylling", "reker", "karri", "egg"],
-      "tags": ["ris", "kylling", "reker", "karri"],
-      "allergens": ["egg", "crustaceans"],
+      "ingredients": [
+        "ris",
+        "kylling",
+        "reker",
+        "karri",
+        "egg"
+      ],
+      "tags": [
+        "ris",
+        "kylling",
+        "reker",
+        "karri"
+      ],
+      "allergens": [
+        "egg",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og skalldyr.",
         "en": "Contains egg and crustaceans."
@@ -950,16 +1353,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 195,
-        "dine_in": 220
+        "takeaway": 210,
+        "dine_in": 230
       },
       "category": "Ris",
-      "ingredients": ["ris", "oksekjøtt", "egg", "soya"],
-      "tags": ["ris", "okse"],
-      "allergens": ["soy", "egg"],
+      "ingredients": [
+        "ris",
+        "oksekjøtt",
+        "egg",
+        "soya"
+      ],
+      "tags": [
+        "ris",
+        "okse"
+      ],
+      "allergens": [
+        "egg",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og egg.",
-        "en": "Contains soy and egg."
+        "no": "Inneholder egg, gluten og soya.",
+        "en": "Contains egg, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -978,13 +1393,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 230,
-        "dine_in": 250
+        "takeaway": 240,
+        "dine_in": 260
       },
       "category": "Ris",
-      "ingredients": ["ris", "kyllingspyd", "soya", "egg", "peanøtter", "hvetemel"],
-      "tags": ["ris", "kylling", "deal", "meny"],
-      "allergens": ["soy", "egg", "peanuts", "gluten"],
+      "ingredients": [
+        "ris",
+        "kyllingspyd",
+        "soya",
+        "egg",
+        "peanøtter",
+        "hvetemel"
+      ],
+      "tags": [
+        "ris",
+        "kylling",
+        "deal",
+        "meny"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "peanuts",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg, peanøtter og gluten.",
         "en": "Contains soy, egg, peanuts and gluten."
@@ -1007,16 +1439,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 220,
-        "dine_in": 240
+        "takeaway": 235,
+        "dine_in": 250
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "cashewnøtter", "grønnsaker", "soya"],
-      "tags": ["kylling", "cashewnøtter", "wok"],
-      "allergens": ["soy", "cashews"],
+      "ingredients": [
+        "kylling",
+        "cashewnøtter",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "kylling",
+        "cashewnøtter",
+        "wok"
+      ],
+      "allergens": [
+        "cashews",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og cashewnøtter.",
-        "en": "Contains soy and cashews."
+        "no": "Inneholder cashewnøtter, gluten og soya.",
+        "en": "Contains cashews, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1035,16 +1480,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 220
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "grønnsaker", "soya"],
-      "tags": ["kylling", "chop suey", "klassiker"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "kylling",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "kylling",
+        "chop suey",
+        "klassiker"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1063,13 +1519,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "ananas", "paprika", "hvetemel", "egg"],
-      "tags": ["kylling", "fritert", "sursøt"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "kylling",
+        "ananas",
+        "paprika",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "kylling",
+        "fritert",
+        "sursøt"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten.",
         "en": "Contains egg and gluten."
@@ -1091,16 +1560,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 220
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "pepper", "soya", "grønnsaker"],
-      "tags": ["kylling", "pepper"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "kylling",
+        "pepper",
+        "soya",
+        "grønnsaker"
+      ],
+      "tags": [
+        "kylling",
+        "pepper"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1119,13 +1599,23 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "karri", "kokosmelk", "grønnsaker"],
-      "tags": ["kylling", "karri"],
-      "allergens": ["coconut-milk"],
+      "ingredients": [
+        "kylling",
+        "karri",
+        "kokosmelk",
+        "grønnsaker"
+      ],
+      "tags": [
+        "kylling",
+        "karri"
+      ],
+      "allergens": [
+        "coconut-milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder kokosmelk.",
         "en": "Contains coconut milk."
@@ -1147,13 +1637,25 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "rød karri", "kokosmelk", "bambusskudd"],
-      "tags": ["kylling", "karri", "thai", "sterk"],
-      "allergens": ["coconut-milk"],
+      "ingredients": [
+        "kylling",
+        "rød karri",
+        "kokosmelk",
+        "bambusskudd"
+      ],
+      "tags": [
+        "kylling",
+        "karri",
+        "thai",
+        "sterk"
+      ],
+      "allergens": [
+        "coconut-milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder kokosmelk.",
         "en": "Contains coconut milk."
@@ -1175,13 +1677,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "ingefær", "chili", "soya", "egg", "hvetemel"],
-      "tags": ["kylling", "fritert", "sterk", "ingefær"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "kylling",
+        "ingefær",
+        "chili",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "kylling",
+        "fritert",
+        "sterk",
+        "ingefær"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."
@@ -1203,16 +1721,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "peanøtter", "chili", "soya"],
-      "tags": ["kylling", "gon bao", "szechuan", "sterk"],
-      "allergens": ["soy", "peanuts"],
+      "ingredients": [
+        "kylling",
+        "peanøtter",
+        "chili",
+        "soya"
+      ],
+      "tags": [
+        "kylling",
+        "gon bao",
+        "szechuan",
+        "sterk"
+      ],
+      "allergens": [
+        "gluten",
+        "peanuts",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og peanøtter.",
-        "en": "Contains soy and peanuts."
+        "no": "Inneholder gluten, peanøtter og soya.",
+        "en": "Contains gluten, peanuts and soy."
       },
       "dietary": [],
       "available": true,
@@ -1231,13 +1763,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "peanøtter", "egg", "hvetemel"],
-      "tags": ["kylling", "satay", "spyd"],
-      "allergens": ["egg", "peanuts", "gluten"],
+      "ingredients": [
+        "kylling",
+        "peanøtter",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "kylling",
+        "satay",
+        "spyd"
+      ],
+      "allergens": [
+        "egg",
+        "peanuts",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg, peanøtter og gluten.",
         "en": "Contains egg, peanuts and gluten."
@@ -1259,12 +1804,21 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "szechuanpepper", "chili", "grønnsaker"],
-      "tags": ["kylling", "szechuan", "sterk"],
+      "ingredients": [
+        "kylling",
+        "szechuanpepper",
+        "chili",
+        "grønnsaker"
+      ],
+      "tags": [
+        "kylling",
+        "szechuan",
+        "sterk"
+      ],
       "allergens": [],
       "allergen_notes": {
         "no": "",
@@ -1287,13 +1841,25 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "grønn karri", "kokosmelk", "bambusskudd"],
-      "tags": ["kylling", "karri", "thai", "sterk"],
-      "allergens": ["coconut-milk"],
+      "ingredients": [
+        "kylling",
+        "grønn karri",
+        "kokosmelk",
+        "bambusskudd"
+      ],
+      "tags": [
+        "kylling",
+        "karri",
+        "thai",
+        "sterk"
+      ],
+      "allergens": [
+        "coconut-milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder kokosmelk.",
         "en": "Contains coconut milk."
@@ -1315,13 +1881,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "hvitløk", "chili", "soya", "egg", "hvetemel"],
-      "tags": ["kylling", "fritert", "sterk", "hvitløk"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "kylling",
+        "hvitløk",
+        "chili",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "kylling",
+        "fritert",
+        "sterk",
+        "hvitløk"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."
@@ -1343,16 +1925,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Kylling",
-      "ingredients": ["kylling", "soya", "chili", "krydder"],
-      "tags": ["kylling", "kinesisk", "sterk", "spesial"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "kylling",
+        "soya",
+        "chili",
+        "krydder"
+      ],
+      "tags": [
+        "kylling",
+        "kinesisk",
+        "sterk",
+        "spesial"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1372,13 +1967,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 240,
-        "dine_in": 270
+        "takeaway": 260,
+        "dine_in": 295
       },
       "category": "Fisk",
-      "ingredients": ["torsk", "chili", "soya", "egg", "hvetemel"],
-      "tags": ["fisk", "torsk", "fritert", "sterk"],
-      "allergens": ["soy", "egg", "fish", "gluten"],
+      "ingredients": [
+        "torsk",
+        "chili",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "fisk",
+        "torsk",
+        "fritert",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "fish",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg, fisk og gluten.",
         "en": "Contains soy, egg, fish and gluten."
@@ -1400,16 +2011,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 240,
-        "dine_in": 270
+        "takeaway": 260,
+        "dine_in": 295
       },
       "category": "Fisk",
-      "ingredients": ["torsk", "ananas", "paprika", "egg", "hvetemel"],
-      "tags": ["fisk", "torsk", "fritert", "sursøt"],
-      "allergens": ["egg", "fish", "gluten"],
+      "ingredients": [
+        "torsk",
+        "ananas",
+        "paprika",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "fisk",
+        "torsk",
+        "fritert",
+        "sursøt"
+      ],
+      "allergens": [
+        "egg",
+        "fish"
+      ],
       "allergen_notes": {
-        "no": "Inneholder egg, fisk og gluten.",
-        "en": "Contains egg, fish and gluten."
+        "no": "Inneholder egg og fisk.",
+        "en": "Contains egg and fish."
       },
       "dietary": [],
       "available": true,
@@ -1428,13 +2053,33 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 240,
-        "dine_in": 270
+        "takeaway": 260,
+        "dine_in": 295
       },
       "category": "Fisk",
-      "ingredients": ["torsk", "rød karri", "kokosmelk", "soya", "egg", "hvetemel"],
-      "tags": ["fisk", "torsk", "fritert", "karri", "sterk", "thai"],
-      "allergens": ["soy", "egg", "coconut-milk", "fish", "gluten"],
+      "ingredients": [
+        "torsk",
+        "rød karri",
+        "kokosmelk",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "fisk",
+        "torsk",
+        "fritert",
+        "karri",
+        "sterk",
+        "thai"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "coconut-milk",
+        "fish",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg, kokosmelk, fisk og gluten.",
         "en": "Contains soy, egg, coconut milk, fish and gluten."
@@ -1457,13 +2102,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 260,
-        "dine_in": 290
+        "takeaway": 280,
+        "dine_in": 310
       },
       "category": "And",
-      "ingredients": ["and", "pepper", "soya", "egg", "hvetemel"],
-      "tags": ["and", "fritert", "pepper"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "and",
+        "pepper",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "and",
+        "fritert",
+        "pepper"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."
@@ -1485,16 +2144,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 260,
-        "dine_in": 290
+        "takeaway": 280,
+        "dine_in": 310
       },
       "category": "And",
-      "ingredients": ["and", "ananas", "paprika", "egg", "hvetemel"],
-      "tags": ["and", "fritert", "sursøt"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "and",
+        "ananas",
+        "paprika",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "and",
+        "fritert",
+        "sursøt"
+      ],
+      "allergens": [
+        "egg"
+      ],
       "allergen_notes": {
-        "no": "Inneholder egg og gluten.",
-        "en": "Contains egg and gluten."
+        "no": "Inneholder egg.",
+        "en": "Contains egg."
       },
       "dietary": [],
       "available": true,
@@ -1513,13 +2184,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 260,
-        "dine_in": 290
+        "takeaway": 280,
+        "dine_in": 310
       },
       "category": "And",
-      "ingredients": ["and", "chili", "soya", "egg", "hvetemel"],
-      "tags": ["and", "fritert", "sterk"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "and",
+        "chili",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "and",
+        "fritert",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."
@@ -1541,13 +2226,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 260,
-        "dine_in": 290
+        "takeaway": 280,
+        "dine_in": 310
       },
       "category": "And",
-      "ingredients": ["and", "grønnsaker", "soya", "hvetemel"],
-      "tags": ["and", "stekt", "kinesisk", "sterk"],
-      "allergens": ["soy", "gluten"],
+      "ingredients": [
+        "and",
+        "grønnsaker",
+        "soya",
+        "hvetemel"
+      ],
+      "tags": [
+        "and",
+        "stekt",
+        "kinesisk",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya og gluten.",
         "en": "Contains soy and gluten."
@@ -1570,13 +2268,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 260,
-        "dine_in": 289
+        "takeaway": 280,
+        "dine_in": 310
       },
       "category": "Lam",
-      "ingredients": ["lammefilet", "ingefær", "chili", "soya", "hvetemel"],
-      "tags": ["lam", "ingefær", "sterk"],
-      "allergens": ["soy", "gluten"],
+      "ingredients": [
+        "lammefilet",
+        "ingefær",
+        "chili",
+        "soya",
+        "hvetemel"
+      ],
+      "tags": [
+        "lam",
+        "ingefær",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya og gluten.",
         "en": "Contains soy and gluten."
@@ -1598,13 +2309,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 260,
-        "dine_in": 289
+        "takeaway": 280,
+        "dine_in": 310
       },
       "category": "Lam",
-      "ingredients": ["lammefilet", "krydder", "soya", "hvetemel"],
-      "tags": ["lam", "kinesisk", "sterk", "spesial"],
-      "allergens": ["soy", "gluten"],
+      "ingredients": [
+        "lammefilet",
+        "krydder",
+        "soya",
+        "hvetemel"
+      ],
+      "tags": [
+        "lam",
+        "kinesisk",
+        "sterk",
+        "spesial"
+      ],
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya og gluten.",
         "en": "Contains soy and gluten."
@@ -1626,16 +2350,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 260,
-        "dine_in": 289
+        "takeaway": 280,
+        "dine_in": 310
       },
       "category": "Lam",
-      "ingredients": ["lammefilet", "hvitløk", "chili", "soya"],
-      "tags": ["lam", "hvitløk", "sterk"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "lammefilet",
+        "hvitløk",
+        "chili",
+        "soya"
+      ],
+      "tags": [
+        "lam",
+        "hvitløk",
+        "sterk"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1655,16 +2391,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 220
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "grønnsaker", "soya"],
-      "tags": ["oksekjøtt", "biff", "chop suey", "klassiker"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "oksekjøtt",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "chop suey",
+        "klassiker"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1683,16 +2431,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 220,
-        "dine_in": 240
+        "takeaway": 235,
+        "dine_in": 250
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "cashewnøtter", "grønnsaker", "soya"],
-      "tags": ["oksekjøtt", "biff", "cashewnøtter", "wok"],
-      "allergens": ["soy", "cashews"],
+      "ingredients": [
+        "oksekjøtt",
+        "cashewnøtter",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "cashewnøtter",
+        "wok"
+      ],
+      "allergens": [
+        "cashews",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og cashewnøtter.",
-        "en": "Contains soy and cashews."
+        "no": "Inneholder cashewnøtter, gluten og soya.",
+        "en": "Contains cashews, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1711,16 +2473,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "brokkoli", "soya"],
-      "tags": ["oksekjøtt", "biff", "brokkoli"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "oksekjøtt",
+        "brokkoli",
+        "soya"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "brokkoli"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1739,13 +2512,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "grønnsaker", "chili", "soya", "hvetemel"],
-      "tags": ["oksekjøtt", "biff", "sterk"],
-      "allergens": ["soy", "gluten"],
+      "ingredients": [
+        "oksekjøtt",
+        "grønnsaker",
+        "chili",
+        "soya",
+        "hvetemel"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya og gluten.",
         "en": "Contains soy and gluten."
@@ -1767,12 +2553,22 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "szechuanpepper", "chili", "grønnsaker"],
-      "tags": ["oksekjøtt", "biff", "szechuan", "sterk"],
+      "ingredients": [
+        "oksekjøtt",
+        "szechuanpepper",
+        "chili",
+        "grønnsaker"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "szechuan",
+        "sterk"
+      ],
       "allergens": [],
       "allergen_notes": {
         "no": "",
@@ -1795,13 +2591,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "peanøtter", "chili", "soya", "hvetemel"],
-      "tags": ["oksekjøtt", "biff", "gon bao", "szechuan", "sterk"],
-      "allergens": ["soy", "peanuts", "gluten"],
+      "ingredients": [
+        "oksekjøtt",
+        "peanøtter",
+        "chili",
+        "soya",
+        "hvetemel"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "gon bao",
+        "szechuan",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "peanuts",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, peanøtter og gluten.",
         "en": "Contains soy, peanuts and gluten."
@@ -1823,12 +2635,19 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 220
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "ananas"],
-      "tags": ["oksekjøtt", "biff", "ananas"],
+      "ingredients": [
+        "oksekjøtt",
+        "ananas"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "ananas"
+      ],
       "allergens": [],
       "allergen_notes": {
         "no": "",
@@ -1851,13 +2670,24 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 220
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "karri", "kokosmelk", "grønnsaker"],
-      "tags": ["oksekjøtt", "biff", "karri"],
-      "allergens": ["coconut-milk"],
+      "ingredients": [
+        "oksekjøtt",
+        "karri",
+        "kokosmelk",
+        "grønnsaker"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "karri"
+      ],
+      "allergens": [
+        "coconut-milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder kokosmelk.",
         "en": "Contains coconut milk."
@@ -1879,13 +2709,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 235,
-        "dine_in": 260
+        "takeaway": 245,
+        "dine_in": 270
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "pepper", "soya", "egg", "hvetemel"],
-      "tags": ["oksekjøtt", "biff", "pepper"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "oksekjøtt",
+        "pepper",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "pepper"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."
@@ -1907,16 +2751,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "hvitløk", "chili", "soya"],
-      "tags": ["oksekjøtt", "biff", "hvitløk", "sterk"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "oksekjøtt",
+        "hvitløk",
+        "chili",
+        "soya"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "hvitløk",
+        "sterk"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1935,13 +2792,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "rød karri", "kokosmelk", "bambusskudd"],
-      "tags": ["oksekjøtt", "biff", "karri", "thai", "sterk"],
-      "allergens": ["coconut-milk"],
+      "ingredients": [
+        "oksekjøtt",
+        "rød karri",
+        "kokosmelk",
+        "bambusskudd"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "karri",
+        "thai",
+        "sterk"
+      ],
+      "allergens": [
+        "coconut-milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder kokosmelk.",
         "en": "Contains coconut milk."
@@ -1963,16 +2833,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "sorte bønner", "soya"],
-      "tags": ["oksekjøtt", "biff", "sorte bønner", "sterk"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "oksekjøtt",
+        "sorte bønner",
+        "soya"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "sorte bønner",
+        "sterk"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -1991,13 +2873,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "peanøtter", "egg", "hvetemel"],
-      "tags": ["oksekjøtt", "biff", "satay", "spyd"],
-      "allergens": ["egg", "peanuts", "gluten"],
+      "ingredients": [
+        "oksekjøtt",
+        "peanøtter",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "satay",
+        "spyd"
+      ],
+      "allergens": [
+        "egg",
+        "peanuts",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg, peanøtter og gluten.",
         "en": "Contains egg, peanuts and gluten."
@@ -2019,13 +2915,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "krydder", "soya", "hvetemel"],
-      "tags": ["oksekjøtt", "biff", "kinesisk", "sterk", "spesial"],
-      "allergens": ["soy", "gluten"],
+      "ingredients": [
+        "oksekjøtt",
+        "krydder",
+        "soya",
+        "hvetemel"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "kinesisk",
+        "sterk",
+        "spesial"
+      ],
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya og gluten.",
         "en": "Contains soy and gluten."
@@ -2047,13 +2957,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Oksekjøtt",
-      "ingredients": ["oksekjøtt", "ingefær", "chili", "soya", "hvetemel"],
-      "tags": ["oksekjøtt", "biff", "ingefær", "sterk"],
-      "allergens": ["soy", "gluten"],
+      "ingredients": [
+        "oksekjøtt",
+        "ingefær",
+        "chili",
+        "soya",
+        "hvetemel"
+      ],
+      "tags": [
+        "oksekjøtt",
+        "biff",
+        "ingefær",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya og gluten.",
         "en": "Contains soy and gluten."
@@ -2076,16 +3000,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 250,
-        "dine_in": 289
+        "takeaway": 270,
+        "dine_in": 299
       },
       "category": "Kongereker",
-      "ingredients": ["kongereker", "krydder", "soya", "grønnsaker"],
-      "tags": ["kongereker", "sjømat", "kinesisk", "sterk"],
-      "allergens": ["soy", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "krydder",
+        "soya",
+        "grønnsaker"
+      ],
+      "tags": [
+        "kongereker",
+        "sjømat",
+        "kinesisk",
+        "sterk"
+      ],
+      "allergens": [
+        "crustaceans",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og skalldyr.",
-        "en": "Contains soy and crustaceans."
+        "no": "Inneholder skalldyr, gluten og soya.",
+        "en": "Contains crustaceans, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -2104,16 +3042,32 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 250,
-        "dine_in": 289
+        "takeaway": 270,
+        "dine_in": 299
       },
       "category": "Kongereker",
-      "ingredients": ["kongereker", "peanøtter", "chili", "soya"],
-      "tags": ["kongereker", "sjømat", "gon bao", "szechuan", "sterk"],
-      "allergens": ["soy", "peanuts", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "peanøtter",
+        "chili",
+        "soya"
+      ],
+      "tags": [
+        "kongereker",
+        "sjømat",
+        "gon bao",
+        "szechuan",
+        "sterk"
+      ],
+      "allergens": [
+        "crustaceans",
+        "gluten",
+        "peanuts",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya, peanøtter og skalldyr.",
-        "en": "Contains soy, peanuts and crustaceans."
+        "no": "Inneholder skalldyr, gluten, peanøtter og soya.",
+        "en": "Contains crustaceans, gluten, peanuts and soy."
       },
       "dietary": [],
       "available": true,
@@ -2132,13 +3086,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 250,
-        "dine_in": 289
+        "takeaway": 270,
+        "dine_in": 299
       },
       "category": "Kongereker",
-      "ingredients": ["kongereker", "ingefær", "chili", "soya", "hvetemel"],
-      "tags": ["kongereker", "sjømat", "ingefær", "sterk"],
-      "allergens": ["soy", "gluten", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "ingefær",
+        "chili",
+        "soya",
+        "hvetemel"
+      ],
+      "tags": [
+        "kongereker",
+        "sjømat",
+        "ingefær",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "gluten",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, gluten og skalldyr.",
         "en": "Contains soy, gluten and crustaceans."
@@ -2160,13 +3129,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 250,
-        "dine_in": 289
+        "takeaway": 270,
+        "dine_in": 299
       },
       "category": "Kongereker",
-      "ingredients": ["kongereker", "rød karri", "kokosmelk", "soya"],
-      "tags": ["kongereker", "sjømat", "karri", "thai", "sterk"],
-      "allergens": ["soy", "coconut-milk", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "rød karri",
+        "kokosmelk",
+        "soya"
+      ],
+      "tags": [
+        "kongereker",
+        "sjømat",
+        "karri",
+        "thai",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "coconut-milk",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, kokosmelk og skalldyr.",
         "en": "Contains soy, coconut milk and crustaceans."
@@ -2188,16 +3172,29 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 250,
-        "dine_in": 289
+        "takeaway": 270,
+        "dine_in": 299
       },
       "category": "Kongereker",
-      "ingredients": ["kongereker", "hvitløk", "chili"],
-      "tags": ["kongereker", "sjømat", "hvitløk", "sterk"],
-      "allergens": ["crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "hvitløk",
+        "chili"
+      ],
+      "tags": [
+        "kongereker",
+        "sjømat",
+        "hvitløk",
+        "sterk"
+      ],
+      "allergens": [
+        "crustaceans",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder skalldyr.",
-        "en": "Contains crustaceans."
+        "no": "Inneholder skalldyr, gluten og soya.",
+        "en": "Contains crustaceans, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -2216,16 +3213,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 250,
-        "dine_in": 289
+        "takeaway": 270,
+        "dine_in": 299
       },
       "category": "Kongereker",
-      "ingredients": ["kongereker", "grønnsaker", "soya"],
-      "tags": ["kongereker", "sjømat", "chop suey"],
-      "allergens": ["soy", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "kongereker",
+        "sjømat",
+        "chop suey"
+      ],
+      "allergens": [
+        "crustaceans",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og skalldyr.",
-        "en": "Contains soy and crustaceans."
+        "no": "Inneholder skalldyr, gluten og soya.",
+        "en": "Contains crustaceans, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -2244,16 +3253,30 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 260,
-        "dine_in": 299
+        "takeaway": 280,
+        "dine_in": 310
       },
       "category": "Kongereker",
-      "ingredients": ["kongereker", "hvetemel", "egg", "ananas", "paprika"],
-      "tags": ["kongereker", "sjømat", "fritert", "sursøt"],
-      "allergens": ["gluten", "crustaceans", "egg"],
+      "ingredients": [
+        "kongereker",
+        "hvetemel",
+        "egg",
+        "ananas",
+        "paprika"
+      ],
+      "tags": [
+        "kongereker",
+        "sjømat",
+        "fritert",
+        "sursøt"
+      ],
+      "allergens": [
+        "crustaceans",
+        "gluten"
+      ],
       "allergen_notes": {
-        "no": "Inneholder gluten, skalldyr og egg.",
-        "en": "Contains gluten, crustaceans and egg."
+        "no": "Inneholder skalldyr og gluten.",
+        "en": "Contains crustaceans and gluten."
       },
       "dietary": [],
       "available": true,
@@ -2272,13 +3295,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 250,
-        "dine_in": 289
+        "takeaway": 270,
+        "dine_in": 299
       },
       "category": "Kongereker",
-      "ingredients": ["kongereker", "peanøtter", "cashewnøtter", "hvetemel"],
-      "tags": ["kongereker", "sjømat", "satay"],
-      "allergens": ["cashews", "peanuts", "gluten", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "peanøtter",
+        "cashewnøtter",
+        "hvetemel"
+      ],
+      "tags": [
+        "kongereker",
+        "sjømat",
+        "satay"
+      ],
+      "allergens": [
+        "cashews",
+        "peanuts",
+        "gluten",
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder cashewnøtter, peanøtter, gluten og skalldyr.",
         "en": "Contains cashews, peanuts, gluten and crustaceans."
@@ -2301,16 +3338,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 220
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Svinekjøtt",
-      "ingredients": ["svinekjøtt", "grønnsaker", "soya"],
-      "tags": ["svin", "chop suey", "klassiker"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "svinekjøtt",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "svin",
+        "chop suey",
+        "klassiker"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -2329,13 +3377,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Svinekjøtt",
-      "ingredients": ["svinekjøtt", "ingefær", "chili", "soya", "hvetemel"],
-      "tags": ["svin", "sterk", "ingefær"],
-      "allergens": ["soy", "gluten"],
+      "ingredients": [
+        "svinekjøtt",
+        "ingefær",
+        "chili",
+        "soya",
+        "hvetemel"
+      ],
+      "tags": [
+        "svin",
+        "sterk",
+        "ingefær"
+      ],
+      "allergens": [
+        "soy",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya og gluten.",
         "en": "Contains soy and gluten."
@@ -2357,13 +3418,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Svinekjøtt",
-      "ingredients": ["svinekjøtt", "peanøtter", "egg", "hvetemel"],
-      "tags": ["svin", "fritert", "satay"],
-      "allergens": ["egg", "peanuts", "gluten"],
+      "ingredients": [
+        "svinekjøtt",
+        "peanøtter",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "svin",
+        "fritert",
+        "satay"
+      ],
+      "allergens": [
+        "egg",
+        "peanuts",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg, peanøtter og gluten.",
         "en": "Contains egg, peanuts and gluten."
@@ -2385,13 +3459,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Svinekjøtt",
-      "ingredients": ["svinekjøtt", "ananas", "paprika", "hvetemel", "egg"],
-      "tags": ["svin", "fritert", "sursøt", "populær"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "svinekjøtt",
+        "ananas",
+        "paprika",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "svin",
+        "fritert",
+        "sursøt",
+        "populær"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten.",
         "en": "Contains egg and gluten."
@@ -2413,13 +3501,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Svinekjøtt",
-      "ingredients": ["svinekjøtt", "pepper", "soya", "egg", "hvetemel"],
-      "tags": ["svin", "fritert", "pepper"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "svinekjøtt",
+        "pepper",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "svin",
+        "fritert",
+        "pepper"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."
@@ -2441,13 +3543,31 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 210,
-        "dine_in": 230
+        "takeaway": 220,
+        "dine_in": 240
       },
       "category": "Svinekjøtt",
-      "ingredients": ["svinekjøtt", "hvitløk", "chili", "soya", "egg", "hvetemel", "peanøtter"],
-      "tags": ["svin", "fritert", "hvitløk", "sterk"],
-      "allergens": ["soy", "egg", "peanuts", "gluten"],
+      "ingredients": [
+        "svinekjøtt",
+        "hvitløk",
+        "chili",
+        "soya",
+        "egg",
+        "hvetemel",
+        "peanøtter"
+      ],
+      "tags": [
+        "svin",
+        "fritert",
+        "hvitløk",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "peanuts",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg, peanøtter og gluten.",
         "en": "Contains soy, egg, peanuts and gluten."
@@ -2469,13 +3589,25 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 250,
-        "dine_in": 279
+        "takeaway": 270,
+        "dine_in": 295
       },
       "category": "Svinekjøtt",
-      "ingredients": ["svineribbe", "bbq-saus", "egg", "hvetemel"],
-      "tags": ["svin", "ribbe", "bbq"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "svineribbe",
+        "bbq-saus",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "svin",
+        "ribbe",
+        "bbq"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten.",
         "en": "Contains egg and gluten."
@@ -2497,13 +3629,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 240,
-        "dine_in": 269
+        "takeaway": 260,
+        "dine_in": 285
       },
       "category": "Svinekjøtt",
-      "ingredients": ["svineribbe", "krydder", "soya", "egg", "hvetemel"],
-      "tags": ["svin", "ribbe", "kinesisk", "sterk"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "svineribbe",
+        "krydder",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "svin",
+        "ribbe",
+        "kinesisk",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."
@@ -2526,13 +3673,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 160,
-        "dine_in": 185
+        "takeaway": 170,
+        "dine_in": 210
       },
       "category": "Andre Retter",
-      "ingredients": ["hamburger", "brød", "pommes frites", "salat", "dressing"],
-      "tags": ["burger", "hjemmelaget", "vestlig"],
-      "allergens": ["gluten", "sesame"],
+      "ingredients": [
+        "hamburger",
+        "brød",
+        "pommes frites",
+        "salat",
+        "dressing"
+      ],
+      "tags": [
+        "burger",
+        "hjemmelaget",
+        "vestlig"
+      ],
+      "allergens": [
+        "gluten",
+        "sesame"
+      ],
       "allergen_notes": {
         "no": "Inneholder gluten (hamburgerbrød). Kan inneholde sesam.",
         "en": "Contains gluten (burger bun). May contain sesame."
@@ -2549,8 +3709,24 @@
             "en": "Choose Weight"
           },
           "options": [
-            { "name": { "no": "100g", "en": "100g" }, "price_modifier": 0, "default": true },
-            { "name": { "no": "200g", "en": "200g" }, "price_modifier": 35 }
+            {
+              "name": {
+                "no": "100g",
+                "en": "100g"
+              },
+              "price_modifier": 0,
+              "default": true
+            },
+            {
+              "name": {
+                "no": "200g",
+                "en": "200g"
+              },
+              "price_modifier": {
+                "takeaway": 25,
+                "dine_in": 20
+              }
+            }
           ]
         }
       ]
@@ -2568,12 +3744,21 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 75,
+        "takeaway": 80,
         "dine_in": 90
       },
       "category": "Andre Retter",
-      "ingredients": ["potet", "olje", "salt"],
-      "tags": ["pommes frites", "fries", "tilbehør", "vestlig"],
+      "ingredients": [
+        "potet",
+        "olje",
+        "salt"
+      ],
+      "tags": [
+        "pommes frites",
+        "fries",
+        "tilbehør",
+        "vestlig"
+      ],
       "allergens": [],
       "allergen_notes": {
         "no": "",
@@ -2596,12 +3781,19 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 90,
+        "takeaway": 95,
         "dine_in": 120
       },
       "category": "Andre Retter",
-      "ingredients": ["pølse", "pommes frites"],
-      "tags": ["pølse", "pommes frites", "vestlig"],
+      "ingredients": [
+        "pølse",
+        "pommes frites"
+      ],
+      "tags": [
+        "pølse",
+        "pommes frites",
+        "vestlig"
+      ],
       "allergens": [],
       "allergen_notes": {
         "no": "",
@@ -2624,12 +3816,20 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 220,
-        "dine_in": 249
+        "takeaway": 240,
+        "dine_in": 260
       },
       "category": "Andre Retter",
-      "ingredients": ["kylling", "pommes frites", "salat"],
-      "tags": ["kylling", "grillet", "vestlig"],
+      "ingredients": [
+        "kylling",
+        "pommes frites",
+        "salat"
+      ],
+      "tags": [
+        "kylling",
+        "grillet",
+        "vestlig"
+      ],
       "allergens": [],
       "allergen_notes": {
         "no": "",
@@ -2652,13 +3852,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 250,
-        "dine_in": 269
+        "takeaway": 270,
+        "dine_in": 289
       },
       "category": "Andre Retter",
-      "ingredients": ["biffstrimler", "løk", "pommes frites", "salat", "bearnaisesaus"],
-      "tags": ["biffsnadder", "biff", "vestlig"],
-      "allergens": ["egg", "gluten", "milk"],
+      "ingredients": [
+        "biffstrimler",
+        "løk",
+        "pommes frites",
+        "salat",
+        "bearnaisesaus"
+      ],
+      "tags": [
+        "biffsnadder",
+        "biff",
+        "vestlig"
+      ],
+      "allergens": [
+        "egg",
+        "gluten",
+        "milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og melk (bearnaisesaus), gluten (pommes frites kan inneholde).",
         "en": "Contains egg and milk (bearnaise sauce), gluten (fries may contain)."
@@ -2680,13 +3894,24 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 95,
+        "takeaway": 100,
         "dine_in": 120
       },
       "category": "Andre Retter",
-      "ingredients": ["potet", "ost", "olje", "salt"],
-      "tags": ["pommes frites", "ost", "vestlig"],
-      "allergens": ["milk"],
+      "ingredients": [
+        "potet",
+        "ost",
+        "olje",
+        "salt"
+      ],
+      "tags": [
+        "pommes frites",
+        "ost",
+        "vestlig"
+      ],
+      "allergens": [
+        "milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder melk (ost).",
         "en": "Contains milk (cheese)."
@@ -2708,13 +3933,25 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 200,
+        "takeaway": 210,
         "dine_in": 220
       },
       "category": "Andre Retter",
-      "ingredients": ["kyllingnuggets", "pommes frites", "hvetemel", "egg"],
-      "tags": ["nuggets", "kylling", "vestlig"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "kyllingnuggets",
+        "pommes frites",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "nuggets",
+        "kylling",
+        "vestlig"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten.",
         "en": "Contains egg and gluten."
@@ -2737,12 +3974,26 @@
       },
       "image_url": null,
       "price": {
-        "dine_in": 110
+        "dine_in": 120
       },
       "category": "Dessert",
-      "ingredients": ["banan", "is", "hvetemel", "egg"],
-      "tags": ["dessert", "is", "frukt", "klassiker"],
-      "allergens": ["milk", "gluten", "egg"],
+      "ingredients": [
+        "banan",
+        "is",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "dessert",
+        "is",
+        "frukt",
+        "klassiker"
+      ],
+      "allergens": [
+        "milk",
+        "gluten",
+        "egg"
+      ],
       "allergen_notes": {
         "no": "Inneholder melk (is), gluten og egg (frityrdeig).",
         "en": "Contains milk (ice cream), gluten and egg (batter)."
@@ -2765,16 +4016,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 150,
-        "dine_in": 170
+        "takeaway": 165,
+        "dine_in": 185
       },
       "category": "Lunsj",
-      "ingredients": ["kylling", "grønnsaker", "soya"],
-      "tags": ["lunsj", "kylling", "chop suey"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "kylling",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "lunsj",
+        "kylling",
+        "chop suey"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -2793,16 +4055,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 150,
-        "dine_in": 170
+        "takeaway": 165,
+        "dine_in": 185
       },
       "category": "Lunsj",
-      "ingredients": ["oksekjøtt", "grønnsaker", "soya"],
-      "tags": ["lunsj", "oksekjøtt", "chop suey"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "oksekjøtt",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "lunsj",
+        "oksekjøtt",
+        "chop suey"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -2821,13 +4094,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 150,
-        "dine_in": 170
+        "takeaway": 165,
+        "dine_in": 185
       },
       "category": "Lunsj",
-      "ingredients": ["kylling", "ananas", "hvetemel", "egg"],
-      "tags": ["lunsj", "kylling", "fritert", "sursøt"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "kylling",
+        "ananas",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "lunsj",
+        "kylling",
+        "fritert",
+        "sursøt"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten.",
         "en": "Contains egg and gluten."
@@ -2849,13 +4135,25 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 155,
-        "dine_in": 175
+        "takeaway": 170,
+        "dine_in": 185
       },
       "category": "Lunsj",
-      "ingredients": ["kylling", "rød karri", "kokosmelk"],
-      "tags": ["lunsj", "kylling", "karri", "thai", "sterk"],
-      "allergens": ["coconut-milk"],
+      "ingredients": [
+        "kylling",
+        "rød karri",
+        "kokosmelk"
+      ],
+      "tags": [
+        "lunsj",
+        "kylling",
+        "karri",
+        "thai",
+        "sterk"
+      ],
+      "allergens": [
+        "coconut-milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder kokosmelk.",
         "en": "Contains coconut milk."
@@ -2877,16 +4175,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 160,
-        "dine_in": 175
+        "takeaway": 175,
+        "dine_in": 185
       },
       "category": "Lunsj",
-      "ingredients": ["oksekjøtt", "pepper", "soya"],
-      "tags": ["lunsj", "oksekjøtt", "pepper"],
-      "allergens": ["soy"],
+      "ingredients": [
+        "oksekjøtt",
+        "pepper",
+        "soya"
+      ],
+      "tags": [
+        "lunsj",
+        "oksekjøtt",
+        "pepper"
+      ],
+      "allergens": [
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya.",
-        "en": "Contains soy."
+        "no": "Inneholder gluten og soya.",
+        "en": "Contains gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -2905,13 +4214,23 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 155,
-        "dine_in": 175
+        "takeaway": 170,
+        "dine_in": 185
       },
       "category": "Lunsj",
-      "ingredients": ["oksekjøtt", "karri", "kokosmelk"],
-      "tags": ["lunsj", "oksekjøtt", "karri"],
-      "allergens": ["coconut-milk"],
+      "ingredients": [
+        "oksekjøtt",
+        "karri",
+        "kokosmelk"
+      ],
+      "tags": [
+        "lunsj",
+        "oksekjøtt",
+        "karri"
+      ],
+      "allergens": [
+        "coconut-milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder kokosmelk.",
         "en": "Contains coconut milk."
@@ -2933,13 +4252,23 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 155,
-        "dine_in": 175
+        "takeaway": 170,
+        "dine_in": 185
       },
       "category": "Lunsj",
-      "ingredients": ["kylling", "karri", "kokosmelk"],
-      "tags": ["lunsj", "kylling", "karri"],
-      "allergens": ["coconut-milk"],
+      "ingredients": [
+        "kylling",
+        "karri",
+        "kokosmelk"
+      ],
+      "tags": [
+        "lunsj",
+        "kylling",
+        "karri"
+      ],
+      "allergens": [
+        "coconut-milk"
+      ],
       "allergen_notes": {
         "no": "Inneholder kokosmelk.",
         "en": "Contains coconut milk."
@@ -2961,13 +4290,25 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 150,
-        "dine_in": 170
+        "takeaway": 170,
+        "dine_in": 185
       },
       "category": "Lunsj",
-      "ingredients": ["svinekjøtt", "hvetemel", "egg"],
-      "tags": ["lunsj", "svin", "fritert", "sursøt"],
-      "allergens": ["egg", "gluten"],
+      "ingredients": [
+        "svinekjøtt",
+        "hvetemel",
+        "egg"
+      ],
+      "tags": [
+        "lunsj",
+        "svin",
+        "fritert",
+        "sursøt"
+      ],
+      "allergens": [
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder egg og gluten.",
         "en": "Contains egg and gluten."
@@ -2989,16 +4330,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 140,
-        "dine_in": 165
+        "takeaway": 150,
+        "dine_in": 170
       },
       "category": "Lunsj",
-      "ingredients": ["ris", "kylling", "reker", "egg"],
-      "tags": ["lunsj", "ris", "kylling", "reker"],
-      "allergens": ["egg", "crustaceans"],
+      "ingredients": [
+        "ris",
+        "kylling",
+        "reker",
+        "egg"
+      ],
+      "tags": [
+        "lunsj",
+        "ris",
+        "kylling",
+        "reker"
+      ],
+      "allergens": [
+        "egg"
+      ],
       "allergen_notes": {
-        "no": "Inneholder egg og skalldyr.",
-        "en": "Contains egg and crustaceans."
+        "no": "Inneholder egg.",
+        "en": "Contains egg."
       },
       "dietary": [],
       "available": true,
@@ -3017,16 +4370,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 175,
-        "dine_in": 190
+        "takeaway": 185,
+        "dine_in": 200
       },
       "category": "Lunsj",
-      "ingredients": ["kongereker", "pepper", "soya"],
-      "tags": ["lunsj", "kongereker", "pepper"],
-      "allergens": ["soy", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "pepper",
+        "soya"
+      ],
+      "tags": [
+        "lunsj",
+        "kongereker",
+        "pepper"
+      ],
+      "allergens": [
+        "crustaceans",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og skalldyr.",
-        "en": "Contains soy and crustaceans."
+        "no": "Inneholder skalldyr, gluten og soya.",
+        "en": "Contains crustaceans, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -3045,16 +4410,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 175,
-        "dine_in": 190
+        "takeaway": 185,
+        "dine_in": 200
       },
       "category": "Lunsj",
-      "ingredients": ["kongereker", "grønnsaker", "soya"],
-      "tags": ["lunsj", "kongereker", "chop suey"],
-      "allergens": ["soy", "crustaceans"],
+      "ingredients": [
+        "kongereker",
+        "grønnsaker",
+        "soya"
+      ],
+      "tags": [
+        "lunsj",
+        "kongereker",
+        "chop suey"
+      ],
+      "allergens": [
+        "crustaceans",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-        "no": "Inneholder soya og skalldyr.",
-        "en": "Contains soy and crustaceans."
+        "no": "Inneholder skalldyr, gluten og soya.",
+        "en": "Contains crustaceans, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -3073,13 +4450,27 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 185,
-        "dine_in": 195
+        "takeaway": 195,
+        "dine_in": 210
       },
       "category": "Lunsj",
-      "ingredients": ["and", "pepper", "soya", "egg", "hvetemel"],
-      "tags": ["lunsj", "and", "pepper"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "and",
+        "pepper",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "lunsj",
+        "and",
+        "pepper"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."
@@ -3101,13 +4492,28 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 185,
-        "dine_in": 195
+        "takeaway": 195,
+        "dine_in": 210
       },
       "category": "Lunsj",
-      "ingredients": ["and", "chili", "soya", "egg", "hvetemel"],
-      "tags": ["lunsj", "and", "chili", "sterk"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "and",
+        "chili",
+        "soya",
+        "egg",
+        "hvetemel"
+      ],
+      "tags": [
+        "lunsj",
+        "and",
+        "chili",
+        "sterk"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."
@@ -3120,25 +4526,39 @@
       "id": "dish-082",
       "dish_number": "82",
       "name": {
-          "no": "Stekt nudler med kylling (kinesisk/thaivis)",
-          "en": "Stir-fried noodles with chicken (Chinese/Thai style)"
+        "no": "Stekt nudler med kylling (kinesisk/thaivis)",
+        "en": "Stir-fried noodles with chicken (Chinese/Thai style)"
       },
       "description": {
-          "no": "Lunsjporsjon. Stekte nudler med kylling i en kombinasjon av kinesisk og thailandsk stil.",
-          "en": "Lunch portion. Stir-fried noodles with chicken in a combination of Chinese and Thai styles."
+        "no": "Lunsjporsjon. Stekte nudler med kylling i en kombinasjon av kinesisk og thailandsk stil.",
+        "en": "Lunch portion. Stir-fried noodles with chicken in a combination of Chinese and Thai styles."
       },
       "image_url": null,
       "price": {
-          "takeaway": 175,
-          "dine_in": 185
+        "takeaway": 185,
+        "dine_in": 195
       },
       "category": "Lunsj",
-      "ingredients": ["nudler", "kylling", "egg", "soya"],
-      "tags": ["lunsj", "nudler", "kylling", "kombinasjon"],
-      "allergens": ["soy", "egg"],
+      "ingredients": [
+        "nudler",
+        "kylling",
+        "egg",
+        "soya"
+      ],
+      "tags": [
+        "lunsj",
+        "nudler",
+        "kylling",
+        "kombinasjon"
+      ],
+      "allergens": [
+        "egg",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-          "no": "Inneholder soya og egg.",
-          "en": "Contains soy and egg."
+        "no": "Inneholder egg, gluten og soya.",
+        "en": "Contains egg, gluten and soy."
       },
       "dietary": [],
       "available": true,
@@ -3148,31 +4568,45 @@
       "id": "dish-083",
       "dish_number": "83",
       "name": {
-          "no": "Stekte nudler med oksekjøtt (kinesisk/thaivis)",
-          "en": "Stir-fried noodles with beef (Chinese/Thai style)"
+        "no": "Stekte nudler med oksekjøtt (kinesisk/thaivis)",
+        "en": "Stir-fried noodles with beef (Chinese/Thai style)"
       },
       "description": {
-          "no": "Lunsjporsjon. Stekte nudler med oksekjøtt i en kombinasjon av kinesisk og thailandsk stil.",
-          "en": "Lunch portion. Stir-fried noodles with beef in a combination of Chinese and Thai styles."
+        "no": "Lunsjporsjon. Stekte nudler med oksekjøtt i en kombinasjon av kinesisk og thailandsk stil.",
+        "en": "Lunch portion. Stir-fried noodles with beef in a combination of Chinese and Thai styles."
       },
       "image_url": null,
       "price": {
-          "takeaway": 175,
-          "dine_in": 185
+        "takeaway": 185,
+        "dine_in": 195
       },
       "category": "Lunsj",
-      "ingredients": ["nudler", "oksekjøtt", "egg", "soya"],
-      "tags": ["lunsj", "nudler", "oksekjøtt", "kombinasjon"],
-      "allergens": ["soy", "egg"],
+      "ingredients": [
+        "nudler",
+        "oksekjøtt",
+        "egg",
+        "soya"
+      ],
+      "tags": [
+        "lunsj",
+        "nudler",
+        "oksekjøtt",
+        "kombinasjon"
+      ],
+      "allergens": [
+        "egg",
+        "gluten",
+        "soy"
+      ],
       "allergen_notes": {
-          "no": "Inneholder soya og egg.",
-          "en": "Contains soy and egg."
+        "no": "Inneholder egg, gluten og soya.",
+        "en": "Contains egg, gluten and soy."
       },
       "dietary": [],
       "available": true,
       "spice_level": 1
     },
-    // --- Drikke---
+    // --- Drikke ---
     {
       "id": "drink-001",
       "dish_number": "B1",
@@ -3186,12 +4620,16 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 35,
+        "takeaway": 40,
         "dine_in": 55
       },
       "category": "Drikke",
       "ingredients": [],
-      "tags": ["drikke", "brus", "kald drikke"],
+      "tags": [
+        "drikke",
+        "brus",
+        "kald drikke"
+      ],
       "allergens": [],
       "allergen_notes": {
         "no": "",
@@ -3209,11 +4647,42 @@
             "en": "Choose Soda Type"
           },
           "options": [
-            { "name": { "no": "Coca-Cola", "en": "Coca-Cola" }, "price_modifier": 0, "default": true },
-            { "name": { "no": "Coca-Cola Uten Sukker", "en": "Coca-Cola Zero Sugar" }, "price_modifier": 0 },
-            { "name": { "no": "Pepsi Max", "en": "Pepsi Max" }, "price_modifier": 0 },
-            { "name": { "no": "Fanta", "en": "Fanta" }, "price_modifier": 0 },
-            { "name": { "no": "Sprite", "en": "Sprite" }, "price_modifier": 0 }
+            {
+              "name": {
+                "no": "Coca-Cola",
+                "en": "Coca-Cola"
+              },
+              "price_modifier": 0,
+              "default": true
+            },
+            {
+              "name": {
+                "no": "Coca-Cola Uten Sukker",
+                "en": "Coca-Cola Zero Sugar"
+              },
+              "price_modifier": 0
+            },
+            {
+              "name": {
+                "no": "Pepsi Max",
+                "en": "Pepsi Max"
+              },
+              "price_modifier": 0
+            },
+            {
+              "name": {
+                "no": "Fanta",
+                "en": "Fanta"
+              },
+              "price_modifier": 0
+            },
+            {
+              "name": {
+                "no": "Sprite",
+                "en": "Sprite"
+              },
+              "price_modifier": 0
+            }
           ]
         }
       ]
@@ -3235,7 +4704,12 @@
       },
       "category": "Drikke",
       "ingredients": [],
-      "tags": ["drikke", "brus", "kald drikke", "deling"],
+      "tags": [
+        "drikke",
+        "brus",
+        "kald drikke",
+        "deling"
+      ],
       "allergens": [],
       "allergen_notes": {
         "no": "",
@@ -3253,14 +4727,33 @@
             "en": "Choose Soda Type"
           },
           "options": [
-            { "name": { "no": "Coca-Cola", "en": "Coca-Cola" }, "price_modifier": 0, "default": true },
-            { "name": { "no": "Coca-Cola Uten Sukker", "en": "Coca-Cola Zero Sugar" }, "price_modifier": 0 },
-            { "name": { "no": "Pepsi Max", "en": "Pepsi Max" }, "price_modifier": 0 }
+            {
+              "name": {
+                "no": "Coca-Cola",
+                "en": "Coca-Cola"
+              },
+              "price_modifier": 0,
+              "default": true
+            },
+            {
+              "name": {
+                "no": "Coca-Cola Uten Sukker",
+                "en": "Coca-Cola Zero Sugar"
+              },
+              "price_modifier": 0
+            },
+            {
+              "name": {
+                "no": "Pepsi Max",
+                "en": "Pepsi Max"
+              },
+              "price_modifier": 0
+            }
           ]
         }
       ]
     },
-    // --- Ekstra---
+    // --- Ekstra ---
     {
       "id": "extra-001",
       "dish_number": "E1",
@@ -3278,8 +4771,16 @@
         "dine_in": 90
       },
       "category": "Ekstra",
-      "ingredients": ["kylling", "biff", "svin"],
-      "tags": ["ekstra", "kjøtt", "tilbehør"],
+      "ingredients": [
+        "kylling",
+        "biff",
+        "svin"
+      ],
+      "tags": [
+        "ekstra",
+        "kjøtt",
+        "tilbehør"
+      ],
       "dietary": [],
       "available": true,
       "spice_level": 0
@@ -3302,7 +4803,11 @@
       },
       "category": "Ekstra",
       "ingredients": [],
-      "tags": ["ekstra", "saus", "tilbehør"],
+      "tags": [
+        "ekstra",
+        "saus",
+        "tilbehør"
+      ],
       "dietary": [],
       "available": true,
       "spice_level": 0
@@ -3324,8 +4829,14 @@
         "dine_in": 50
       },
       "category": "Ekstra",
-      "ingredients": ["ris"],
-      "tags": ["ekstra", "ris", "tilbehør"],
+      "ingredients": [
+        "ris"
+      ],
+      "tags": [
+        "ekstra",
+        "ris",
+        "tilbehør"
+      ],
       "dietary": [],
       "available": true,
       "spice_level": 0
@@ -3347,8 +4858,14 @@
         "dine_in": 10
       },
       "category": "Ekstra",
-      "ingredients": ["chili"],
-      "tags": ["ekstra", "chili", "sterk"],
+      "ingredients": [
+        "chili"
+      ],
+      "tags": [
+        "ekstra",
+        "chili",
+        "sterk"
+      ],
       "dietary": [],
       "available": true,
       "spice_level": 5
@@ -3370,9 +4887,18 @@
         "dine_in": 45
       },
       "category": "Ekstra",
-      "ingredients": ["grønnsaker"],
-      "tags": ["ekstra", "grønnsaker", "tilbehør"],
-      "dietary": ["vegetarian", "vegan"],
+      "ingredients": [
+        "grønnsaker"
+      ],
+      "tags": [
+        "ekstra",
+        "grønnsaker",
+        "tilbehør"
+      ],
+      "dietary": [
+        "vegetarian",
+        "vegan"
+      ],
       "available": true,
       "spice_level": 0
     },
@@ -3393,9 +4919,18 @@
         "dine_in": 60
       },
       "category": "Ekstra",
-      "ingredients": ["reker", "tapiokamel"],
-      "tags": ["ekstra", "rekechips", "snacks"],
-      "allergens": ["crustaceans"],
+      "ingredients": [
+        "reker",
+        "tapiokamel"
+      ],
+      "tags": [
+        "ekstra",
+        "rekechips",
+        "snacks"
+      ],
+      "allergens": [
+        "crustaceans"
+      ],
       "allergen_notes": {
         "no": "Inneholder skalldyr.",
         "en": "Contains crustaceans."
@@ -3417,13 +4952,25 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 65,
-        "dine_in": 70
+        "takeaway": 70,
+        "dine_in": 75
       },
       "category": "Ekstra",
-      "ingredients": ["ris", "egg", "soya", "grønnsaker"],
-      "tags": ["ekstra", "oppgradering", "ris"],
-      "allergens": ["soy", "egg"],
+      "ingredients": [
+        "ris",
+        "egg",
+        "soya",
+        "grønnsaker"
+      ],
+      "tags": [
+        "ekstra",
+        "oppgradering",
+        "ris"
+      ],
+      "allergens": [
+        "soy",
+        "egg"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya og egg.",
         "en": "Contains soy and egg."
@@ -3445,13 +4992,26 @@
       },
       "image_url": null,
       "price": {
-        "takeaway": 70,
-        "dine_in": 75
+        "takeaway": 75,
+        "dine_in": 80
       },
       "category": "Ekstra",
-      "ingredients": ["nudler", "egg", "soya", "grønnsaker"],
-      "tags": ["ekstra", "oppgradering", "nudler"],
-      "allergens": ["soy", "egg", "gluten"],
+      "ingredients": [
+        "nudler",
+        "egg",
+        "soya",
+        "grønnsaker"
+      ],
+      "tags": [
+        "ekstra",
+        "oppgradering",
+        "nudler"
+      ],
+      "allergens": [
+        "soy",
+        "egg",
+        "gluten"
+      ],
       "allergen_notes": {
         "no": "Inneholder soya, egg og gluten.",
         "en": "Contains soy, egg and gluten."

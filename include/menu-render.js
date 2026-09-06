@@ -62,18 +62,25 @@
         ) || null;
     }
 
+    // price_modifier is either a flat number (applies equally to both prices) or
+    // an object like { takeaway, dine_in } for tiers that shift each price differently.
+    function modifierFor(priceModifier, key) {
+        if (typeof priceModifier === 'number') return priceModifier;
+        if (priceModifier && typeof priceModifier === 'object') return priceModifier[key] || 0;
+        return 0;
+    }
+
     function renderPriceBlock(dish) {
         const weightOpt = findWeightOption(dish);
         if (weightOpt) {
             return weightOpt.options.map((opt) => {
-                const mod = typeof opt.price_modifier === 'number' ? opt.price_modifier : 0;
                 const label = escapeHtml(opt.name.no);
                 let lines = '';
                 if (dish.price && dish.price.takeaway != null) {
-                    lines += priceLine(`(${label}) ta med`, dish.price.takeaway + mod);
+                    lines += priceLine(`(${label}) ta med`, dish.price.takeaway + modifierFor(opt.price_modifier, 'takeaway'));
                 }
                 if (dish.price && dish.price.dine_in != null) {
-                    lines += priceLine(`(${label}) spis her`, dish.price.dine_in + mod);
+                    lines += priceLine(`(${label}) spis her`, dish.price.dine_in + modifierFor(opt.price_modifier, 'dine_in'));
                 }
                 return lines;
             }).join('');
