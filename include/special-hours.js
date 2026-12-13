@@ -39,12 +39,13 @@
     }
 
     function renderPeriod(period) {
-        const box = document.createElement('div');
-        box.className = 'mt-4 p-4 bg-red-100 rounded-lg';
+        const section = document.createElement('div');
 
-        const title = document.createElement('p');
-        title.className = 'font-bold text-red-700 mb-2';
-        title.textContent = period.title;
+        const title = document.createElement('h3');
+        title.className = 'text-2xl font-semibold text-red-700 mb-3';
+        const icon = document.createElement('i');
+        icon.className = 'fas fa-calendar-days mr-2';
+        title.append(icon, period.title);
 
         const list = document.createElement('ul');
         list.className = 'text-gray-700 space-y-1';
@@ -64,8 +65,8 @@
             list.append(row);
         });
 
-        box.append(title, list);
-        return box;
+        section.append(title, list);
+        return section;
     }
 
     // Tell search engines about the same days. Closed all day is written as 00:00-00:00.
@@ -94,7 +95,13 @@
 
     if (visiblePeriods.length === 0) return;
 
-    const container = document.getElementById('special-hours');
-    if (container) container.append(...visiblePeriods.map(renderPeriod));
+    const card = document.getElementById('special-hours-card');
+    const grid = document.getElementById('info-cards-grid');
+    if (card && grid) {
+        card.append(...visiblePeriods.map(renderPeriod));
+        card.style.display = 'block';
+        // Rearranges the cards to make room for this one, see style.css.
+        grid.classList.add('has-special-hours');
+    }
     updateSchema(visiblePeriods.flatMap((period) => period.days));
 })();

@@ -31,6 +31,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const reopenDateHours = document.getElementById('reopen-date-hours');
         const orderCard = document.getElementById('order-card');
         const locationCard = document.getElementById('location-card');
+        const specialHoursCard = document.getElementById('special-hours-card');
         const infoCardsGrid = document.getElementById('info-cards-grid');
 
         // Show the vacation banner and message
@@ -41,6 +42,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (regularHours) regularHours.style.display = 'none';
         if (orderCard) orderCard.style.display = 'none';
         if (locationCard) locationCard.style.display = 'none';
+        if (specialHoursCard) specialHoursCard.style.display = 'none';
 
         // Center the remaining card by styling its container
         if (infoCardsGrid) {
