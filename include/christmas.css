@@ -1,0 +1,98 @@
+/* Christmas decorations. Only active while christmas.js has put the
+   "christmas" class on <html>, see the dates at the top of that file. */
+
+/* Garland with lanterns under the menu bar */
+.christmas #info {
+    position: relative;
+    padding-top: 100px;
+    background: url('/img/christmas/garland.svg') repeat-x center top / 1280px 190px;
+}
+.christmas #info > .container {
+    position: relative;
+}
+.christmas .christmas-logo {
+    width: 124px;
+}
+.christmas-greeting {
+    margin-bottom: 3rem;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #a41518;
+}
+
+/* Falling snow, behind the text and cards */
+.christmas-snow {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+.christmas-snow span {
+    position: absolute;
+    border-radius: 50%;
+    background: #fff;
+    opacity: 0.9;
+    animation: christmas-fall 10s linear infinite;
+}
+@keyframes christmas-fall {
+    from { transform: translate(0, -60px); opacity: 0; }
+    15%, 85% { opacity: 0.9; }
+    to { transform: translate(24px, 220px); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .christmas-snow span { animation: none; }
+}
+
+/* Snow on top of the info cards */
+.christmas #info-cards-grid > .card {
+    position: relative;
+}
+.christmas #info-cards-grid > .card::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    right: -6px;
+    top: -12px;
+    height: 38px;
+    background: url('/img/christmas/snow-cap.svg') no-repeat center / 100% 100%;
+    pointer-events: none;
+}
+.christmas #hours-card::before {
+    transform: scaleX(-1);
+}
+
+/* Special opening hours as a red envelope (hongbao) */
+.christmas #special-hours-card {
+    padding-top: 92px;
+    overflow: hidden;
+    background-color: #c3221f;
+    border: 2px solid #e9b949;
+    color: #fff3d6;
+}
+.christmas #info-cards-grid > #special-hours-card::before {
+    left: 0;
+    right: 0;
+    top: 0;
+    height: 66px;
+    background-image: url('/img/christmas/envelope-flap.svg');
+}
+.christmas #special-hours-card::after {
+    content: '福';
+    position: absolute;
+    left: 50%;
+    top: 24px;
+    width: 56px;
+    height: 56px;
+    margin: 0 0 0 -28px;
+    border-radius: 50%;
+    background: #e9b949;
+    color: #9b1419;
+    font: 38px/56px 'Ma Shan Zheng', KaiTi, serif;
+    text-align: center;
+}
+.christmas #special-hours-card ul {
+    color: #fff3d6;
+}
+.christmas #special-hours-card .text-red-700 {
+    color: #ffd975;
+}
